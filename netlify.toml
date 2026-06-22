@@ -1,0 +1,4 @@
+# Site statique : aucun build, on publie la racine du dépôt
+[build]
+  publish = "."
+  command = ""
